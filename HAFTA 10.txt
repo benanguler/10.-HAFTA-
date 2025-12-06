@@ -1,0 +1,17 @@
+SELECT        SUM(sut_lt)*40/
+(SELECT DATEDIFF(day,'2014-02-13','2016-12-25'))
+FROM           alinan_sut
+.
+.
+.
+
+SELECT SUM(verilen_para)
+FROM para
+WHERE (musteri_kodu =202)
+.
+.
+.
+
+SELECT   SUM(sut_tutar)
+FROM  alinan_sut
+WHERE (musteri_kodu =202)
